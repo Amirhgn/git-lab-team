@@ -1,2 +1,2 @@
 # git-lab-team
-Gitlab team project
+Git lab team project
